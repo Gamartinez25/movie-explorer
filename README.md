@@ -30,6 +30,6 @@ Sigue estos pasos para ejecutar el proyecto en tu entorno local:
 
 ## El link de la página web desplegada
  ```
-https://movie-explorer-liart.vercel.app/
+https://movie-explorer-sage-psi.vercel.app/
  ```
 
